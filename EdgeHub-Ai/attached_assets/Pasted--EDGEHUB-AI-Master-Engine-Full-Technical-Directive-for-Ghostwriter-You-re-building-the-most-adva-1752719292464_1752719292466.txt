@@ -1,0 +1,173 @@
+ EDGEHUB AI™ Master Engine — Full Technical Directive for Ghostwriter
+
+You’re building the most advanced AI-powered prop pick and DraftKings lineup grading engine in the market. The system must be able to do the following:
+
+⸻
+
+🧠 Core Purpose
+
+EDGEHUB AI™ is an internal proprietary engine used by the founder to:
+	1.	Analyze PrizePicks player props and DraftKings DFS lineups across all major sports.
+	2.	Grade each prop or lineup with a multi-layered intelligence system (63+ modules already defined).
+	3.	Output only A+ edge picks, supported by data-backed explanations.
+	4.	Automatically ingest data, generate results, and export final picks to Telegram or CSV for subscriber delivery.
+
+⸻
+
+🏗️ Architecture Requirements (Phase-by-Phase)
+
+✅ Phase 1–3 (Already Completed)
+	•	Replit Python app initialized.
+	•	Required dependencies installed.
+	•	Base folder structure created.
+
+⸻
+
+✅ Phase 4: Core Intelligence Engine Setup
+
+Build a modular scoring system that takes in player props, DFS pricing, matchup data, and all API-fed information to output a P-Score™, L-Score™, DDS™, PLV™, and an overall EDGE score.
+
+⸻
+
+✅ Intelligence Grading Engine (Complete List — 63+ Modules)
+
+Each pick or player must be run through all of these intelligence filters:
+
+🔍 Value & Market Discrepancy
+	1.	Line Discrepancy Engine
+	2.	Price vs Opportunity Delta
+	3.	Stale Pricing Detector
+	4.	Volume Spike Alert System
+	5.	Backup Player Boost Module
+	6.	Machine-Learned Comp Profiling
+	7.	Undervalued Game Stack Identifier
+	8.	GPT-Powered “Why Am I So Cheap?” Filter
+
+🧠 Predictive Intelligence
+	9.	AI Behavioral Pattern Tracker
+	10.	Talent vs Role Imbalance Detector
+	11.	Elite Teammate Gravity Boost
+	12.	Usage Chain Reaction Model
+	13.	Reverse Engineering Fail-Safe Layer
+	14.	Proof-Based Override Layer
+
+📊 Game Environment Intelligence
+	15.	Pace Forecasting Engine
+	16.	Weather + Turf + Altitude Adjuster
+	17.	Blowout Risk Multiplier
+	18.	Script Volatility Risk Index
+	19.	AI Positional Matchup Index
+	20.	Coaching Style & Scheme Tracker
+
+⛹️‍♂️ Player Form & Role
+	21.	Player Trend Momentum Score
+	22.	Implied Role Shift Detector
+	23.	Body Language & Narrative Video Scan
+	24.	Mental Fatigue / Travel Score
+	25.	Physio & Load Monitoring Layer
+	26.	Unmodelable Playmaker Override
+
+📈 Betting & Market Edge
+	27.	Book Reaction Scanner
+	28.	Real-Time Market Mirage Detector
+	29.	Reverse-Flow Trap Engine
+	30.	Betting Handle Anomaly Detector
+	31.	Toxic Chalk Filter
+	32.	Edge Decay Detector
+
+🧮 Multi-Prop & DFS Correlation
+	33.	Multi-Prop Correlation Matrix (MPCM)
+	34.	Undervalued Stack Piece Identifier
+	35.	Leverage Score System
+	36.	True Ownership Leak Layer
+	37.	Contrarian Angle Validator
+	38.	DFS Salary vs Projection Overlay
+	39.	Cross-Sport Stack Insight Engine
+
+🔄 Live & Last-Minute Adjustments
+	40.	Post-Lock Live Edge Monitor
+	41.	Last-Minute Optimization Engine
+	42.	Confirmed vs Projected Lineup Adjuster
+	43.	News Reaction Speed Score
+	44.	Late Swap Opportunity Optimizer
+
+🧬 Meta Intelligence Layers
+	45.	GPT Human Override Prompt Assistant
+	46.	Rookie CB / Backup Defender Matchup Tracker
+	47.	Reverse Market Psychology Analyzer
+	48.	Historical Volatility Anchor (HVA)
+	49.	Game Flow Cascade Predictor
+	50.	Micro-Narrative AI Detector
+
+🔐 Risk & Portfolio Tools
+	51.	Prop Portfolio Risk Engine
+	52.	EV Heatmap Overlay Generator
+	53.	Positional Risk Matrix
+	54.	DFS Contest-Type Adaptation Layer
+
+🧪 New Modules Just Added
+	55.	Referee Impact Tracker
+	56.	Stadium Acoustics Model
+	57.	Sentiment Shift Detector (X / Reddit)
+	58.	Whale Movement Tracker
+	59.	Contrarian Momentum Engine
+	60.	Ownership Cascade Predictor
+	61.	Sleep Pattern Impact Analyzer
+	62.	Adrenaline Spike Detector
+	63.	Equipment Change Detector
+	64.	Micro-Injury Predictor Model
+
+✅ Confirmed — All of the above modules must work together to assign a composite score and explanation per player or lineup.
+
+⸻
+
+📥 Data Feeds / APIs (Confirmed Stack)
+
+Make sure all of these are integrated:
+	•	✅ Rotowire – Projected & confirmed lineups, injuries
+	•	✅ FantasyLabs / FTN – DFS salaries, ownership %, projections
+	•	✅ PrizePicks API / Scraper – Real-time prop lines
+	•	✅ DraftKings API / Scraper – Salary & player data for DK
+	•	✅ Sportsbook APIs (FanDuel, etc) – Line discrepancies
+	•	✅ SportsdataIO / Sportradar – Game stats, play-by-play, historical data
+	•	✅ News APIs (Google News, Beat Writer Aggregators) – Injury reports, pressers
+	•	✅ Twitter/X Sentiment Monitor – Crowd sentiment shifts
+	•	✅ YouTube/Podcast NLP – For micro-narrative scanning
+	•	✅ Environment API – Weather, turf, altitude
+
+⸻
+
+📦 Functional Outputs
+
+🏆 DFS Lineups
+	•	Generate up to 150 unique DraftKings lineups per slate (NFL, NBA, CFB, PGA, MLB).
+	•	Use stacking strategies: QB + WR + bring-back, game stack, value pairing.
+	•	All lineups must use A+ graded players only.
+	•	Output as CSV and explain rationale (stacking logic, leverage, upside).
+
+📊 PrizePicks Props
+	•	Auto-generate top 2-pick, 3-pick, up to 6-pick slips.
+	•	Assign EDGE score, explain why we like the pick.
+	•	Suggest alternate high-edge plays for optional swaps.
+
+⸻
+
+🧠 How EDGEHUB Grades Picks
+
+Each prop or lineup goes through:
+	1.	Raw Data Ingestion (PrizePicks lines, DK pricing, matchup stats)
+	2.	Player Grading via 63+ modules
+	3.	P-Score™: Prop Strength Score (vs line, opponent, usage, etc.)
+	4.	L-Score™: Leverage Score (DFS ownership, salary vs opportunity)
+	5.	DDS™: Discrepancy Detection Score (market vs platform)
+	6.	PLV™: Player Level Volatility (floor/ceiling modeling)
+	7.	Composite EDGE Score (weighted by sport & contest type)
+	8.	Explanation Generator (auto GPT summary on each pick or stack)
+
+⸻
+
+🗣️ End User Delivery
+	•	Picks & lineups go to Telegram subscribers daily.
+	•	One free pick per day may be posted for lead magnet.
+	•	All backend is automated — only final picks are approved by you.
+	•	Future upgrade: allow full subscription dashboard on web/mobile.
